@@ -16,9 +16,9 @@
   2. `react-native-webview2` 也可以让你在html页面和reactnative之间相互调用js代码。要从rn组件调用html页面的js，你只需要在rn组件中调用`this.web.evalJs("js code...here")` ，若要调用react-native代码，你只需要在html页面中调用 `returnEval("rn code...here")`，同时你需要设置这个组件的属性`evalReturn={(r) => {eval(r)}`.
   3. `react-native-webview2`支持所有其他原生React Native `WebView`的属性.
 
-`WebView` 示例项目: https://github.com/greatbsky/react-native-webview2-demo
+`WebView`示例项目: https://github.com/greatbsky/react-native-webview2-demo
 
-## `WebView` 示例
+## `WebView`示例
 
   ![](https://raw.githubusercontent.com/greatbsky/react-native-webview2-demo/master/WebView2App/image/demo.gif)
 
@@ -42,7 +42,6 @@
 ## `WebView` 配置
 
   **新增的`WebView`的属性**
-
   * **`evalJs`**: 从react-native调用html页面里的js的方法. 例如: ``` this.web.evalJs('var t = document.title; alert(t)'); ```
   * **`evalReturn`**: 若你需要从html页面调用react-native的方法，这个属性是需要的. 固定写法：`evalReturn={(r) => {eval(r)}`.
   * **`go`**: 打开一个新的url. 例如: ``` this.web.go('http://xxxxxx'); ```
