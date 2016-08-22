@@ -46,7 +46,7 @@
   * **`evalReturn`**: 若你需要从html页面调用react-native的方法，这个属性是需要的. 固定写法：`evalReturn={(r) => {eval(r)}`.
   * **`go`**: 打开一个新的url. 例如: ``` this.web.go('http://xxxxxx'); ```
 
-  **其他**
+**其他**
   * **`returnEval`**: 在html页面的一个function，从html页面调用react-native的方法时调用的js方法, 例如：```returnEval('this.setText("from html page...")')```
 
 ## Licensed
